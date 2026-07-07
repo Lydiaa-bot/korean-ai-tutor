@@ -1,0 +1,17 @@
+export default function WelcomeCard() {
+  return (
+    <div className="rounded-3xl bg-white p-8 shadow-md">
+      <h2 className="text-3xl font-semibold">
+        Welcome back 👋
+      </h2>
+
+      <p className="mt-3 text-gray-500">
+        Continue Lesson 1
+      </p>
+
+      <button className="mt-8 rounded-xl bg-black px-6 py-3 text-white hover:bg-gray-800">
+        Continue Learning →
+      </button>
+    </div>
+  );
+}
