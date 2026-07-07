@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function WelcomeCard() {
   return (
     <div className="rounded-3xl bg-white p-8 shadow-md">
@@ -6,12 +8,15 @@ export default function WelcomeCard() {
       </h2>
 
       <p className="mt-3 text-gray-500">
-        Continue Lesson 1
+        Continue your Korean learning journey.
       </p>
 
-      <button className="mt-8 rounded-xl bg-black px-6 py-3 text-white hover:bg-gray-800">
+      <Link
+        href="/study"
+        className="mt-8 inline-block rounded-xl bg-black px-6 py-3 text-white transition hover:bg-gray-800"
+      >
         Continue Learning →
-      </button>
+      </Link>
     </div>
   );
 }
