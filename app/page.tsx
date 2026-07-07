@@ -1,23 +1,28 @@
+import Header from "../components/Header";
 import WelcomeCard from "../components/WelcomeCard";
+import GoalCard from "../components/GoalCard";
+import LessonList from "../components/LessonList";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-slate-50">
-      <div className="mx-auto max-w-6xl px-8 py-16">
+    <main className="min-h-screen bg-slate-100">
 
-        <h1 className="text-5xl font-bold">
-          Korean AI Tutor 🇰🇷
-        </h1>
+      <Header />
 
-        <p className="mt-4 text-lg text-gray-600">
-          Learn Korean with your own materials, powered by AI.
-        </p>
+      <div className="mx-auto max-w-6xl p-8">
 
-        <div className="mt-12">
-          <WelcomeCard />
+        <WelcomeCard />
+
+        <div className="mt-8 grid grid-cols-2 gap-8">
+
+          <GoalCard />
+
+          <LessonList />
+
         </div>
 
       </div>
+
     </main>
   );
 }
